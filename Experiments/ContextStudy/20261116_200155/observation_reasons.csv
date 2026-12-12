@@ -1,0 +1,12 @@
+family,reason,n,rate
+AttackAware,horizontal_completed,9722,0.8439236111111111
+AttackAware,horizontal_not_finished_at_impact,62,0.005381944444444444
+AttackAware,no_horizontal_response_planned,1736,0.15069444444444444
+FastConsistent,horizontal_completed,10796,0.9371527777777777
+FastConsistent,no_horizontal_response_planned,724,0.06284722222222222
+Reference,horizontal_completed,9046,0.7852430555555555
+Reference,horizontal_not_finished_at_impact,962,0.08350694444444444
+Reference,no_horizontal_response_planned,1512,0.13125
+SlowNoisy,horizontal_completed,2783,0.2415798611111111
+SlowNoisy,horizontal_not_finished_at_impact,5501,0.4775173611111111
+SlowNoisy,no_horizontal_response_planned,3236,0.2809027777777778

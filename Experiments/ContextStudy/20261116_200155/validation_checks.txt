@@ -1,0 +1,4 @@
+PASS equal-matrix legacy regression; deep copy; required context; B2/B3 parity
+9 learning-core checks passed
+12 experiment checks passed
+Player diversity checks passed for all 12 family/schedule combinations, change labels, attack response, mixed recall accounting and censored detection

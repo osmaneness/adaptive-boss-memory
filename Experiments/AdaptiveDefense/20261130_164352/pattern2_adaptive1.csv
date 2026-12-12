@@ -1,0 +1,17 @@
+decision,adaptive,demo,pattern,player,profile,attack_kind,context,defense,start,impact,damage,potential,avoided,counter_hit,melee_preference,mean_interval,timing_confidence,recalled_fights
+1,1,1,2,demo-frozen-v1,main,Melee,0,Hold,0.05431,0.39431,0.00000,7,1,0,0.66667,0.00000,0.00000,0
+2,1,1,2,demo-frozen-v1,main,Melee,0,Evade,2.56402,2.90402,0.00000,7,1,0,0.74227,2.50970,0.00000,0
+3,1,1,2,demo-frozen-v1,main,Melee,1,Hold,5.08045,5.42045,7.00000,7,0,0,0.78515,2.51118,0.00000,0
+4,1,1,2,demo-frozen-v1,main,Melee,1,Evade,7.58058,7.92058,0.00000,7,1,0,0.81259,2.50875,0.00000,0
+5,1,1,2,demo-frozen-v1,main,Projectile,2,Hold,10.08085,10.36085,4.00000,4,0,0,0.66305,2.50689,0.99769,0
+6,1,1,2,demo-frozen-v1,main,Projectile,2,Evade,12.58437,12.86437,0.00000,4,1,0,0.55441,2.50615,0.99789,0
+7,1,1,2,demo-frozen-v1,main,Projectile,3,Hold,15.08447,15.36447,4.00000,4,0,0,0.47249,2.50482,0.99788,0
+8,1,1,2,demo-frozen-v1,main,Projectile,3,Evade,17.58468,17.86468,0.00000,4,1,0,0.40899,2.50380,0.99798,0
+9,1,1,2,demo-frozen-v1,main,Melee,0,Guard,20.10132,20.44132,0.00000,7,1,0,0.48862,2.50663,0.99723,0
+10,1,1,2,demo-frozen-v1,main,Melee,0,Counter,22.60745,22.94745,7.00000,7,0,1,0.55279,2.50652,0.99755,0
+11,1,1,2,demo-frozen-v1,main,Melee,1,Guard,25.10763,25.44763,2.10000,7,0,0,0.60520,2.50512,0.99760,0
+12,1,1,2,demo-frozen-v1,main,Projectile,2,Guard,27.62407,27.90408,1.20000,4,0,0,0.53134,2.50761,0.99717,0
+13,1,1,2,demo-frozen-v1,main,Projectile,2,Evade,30.12423,30.40423,0.00000,4,1,0,0.46977,2.50597,0.99721,0
+14,1,1,2,demo-frozen-v1,main,Projectile,3,Guard,32.63028,32.91028,1.20000,4,0,0,0.41804,2.50599,0.99754,0
+15,1,1,2,demo-frozen-v1,main,Projectile,3,Evade,35.14674,35.42674,0.00000,4,1,0,0.37431,2.50829,0.99722,0
+16,1,1,2,demo-frozen-v1,main,Melee,0,Hold,37.66365,38.00365,0.00000,7,1,0,0.44517,2.51019,0.99717,0

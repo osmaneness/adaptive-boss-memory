@@ -1,0 +1,9 @@
+{
+  "frame_start": 29,
+  "frame_end": 1020,
+  "completed_decisions": 8,
+  "model": "hmm-39f72a5c2c0c",
+  "isolated_memory": true,
+  "console_errors": 0,
+  "scene_restored": "Assets/Scenes/BossArena.unity"
+}

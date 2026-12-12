@@ -1,0 +1,155 @@
+{
+    "protocol": "heldout-synthetic-benchmark-v4-hard-c",
+    "families": [
+        "Reference",
+        "FastConsistent",
+        "SlowNoisy",
+        "AttackAware"
+    ],
+    "schedules": [
+        "Stationary",
+        "AbruptReturn",
+        "GradualSwitch"
+    ],
+    "playerPolicies": [
+        {
+            "name": "Reference",
+            "preferred": 0.8,
+            "opposite": 0.13,
+            "missedReaction": 0.06,
+            "latencyMin": 0.1599999964237213,
+            "latencyMax": 0.6200000047683716,
+            "targetedSideAvoidance": 0.0
+        },
+        {
+            "name": "FastConsistent",
+            "preferred": 0.9,
+            "opposite": 0.06,
+            "missedReaction": 0.02,
+            "latencyMin": 0.10000000149011612,
+            "latencyMax": 0.3499999940395355,
+            "targetedSideAvoidance": 0.0
+        },
+        {
+            "name": "SlowNoisy",
+            "preferred": 0.62,
+            "opposite": 0.23,
+            "missedReaction": 0.15,
+            "latencyMin": 0.41999998688697817,
+            "latencyMax": 0.8999999761581421,
+            "targetedSideAvoidance": 0.0
+        },
+        {
+            "name": "AttackAware",
+            "preferred": 0.72,
+            "opposite": 0.18,
+            "missedReaction": 0.05,
+            "latencyMin": 0.20000000298023225,
+            "latencyMax": 0.550000011920929,
+            "targetedSideAvoidance": 0.35
+        }
+    ],
+    "hmm": {
+        "id": "completed-dodge-old-emission-v1",
+        "transition": [
+            0.98252307245113,
+            0.017476927548869996,
+            0.027326440177252586,
+            0.9726735598227474
+        ],
+        "emission": [
+            0.5875084330504563,
+            0.10797855342115542,
+            0.3045130135283884,
+            0.11303911175584444,
+            0.5991184511521509,
+            0.2878424370920047
+        ],
+        "initial": [
+            0.5,
+            0.5
+        ],
+        "actionEmission": [],
+        "observationPolicy": "outcome-close-v1"
+    },
+    "seeds": [
+        1301,
+        1302,
+        1303,
+        1304,
+        1305,
+        1306,
+        1307,
+        1308,
+        1309,
+        1310,
+        1311,
+        1312,
+        1313,
+        1314,
+        1315,
+        1316,
+        1317,
+        1318,
+        1319,
+        1320,
+        1321,
+        1322,
+        1323,
+        1324,
+        1325,
+        1326,
+        1327,
+        1328,
+        1329,
+        1330,
+        1331,
+        1332,
+        1333,
+        1334,
+        1335,
+        1336,
+        1337,
+        1338,
+        1339,
+        1340,
+        1341,
+        1342,
+        1343,
+        1344,
+        1345,
+        1346,
+        1347,
+        1348,
+        1349,
+        1350
+    ],
+    "windows": [
+        15
+    ],
+    "decisionsPerFight": 48,
+    "earlyDecisions": 12,
+    "dt": 0.01666666753590107,
+    "scenarios": [
+        "ABD"
+    ],
+    "modes": [
+        "B2_HMM",
+        "B3_HMM_Memory",
+        "B4_Window_Memory",
+        "B5_Oracle_Memory"
+    ],
+    "estimatorWindow": 4,
+    "estimatorThreshold": 0.6000000238418579,
+    "trainingStatus": "Frozen benchmark_v1 HMM; B4 window 4 / threshold 0.60 from v3; adversarial counter player D; untouched test seeds 1301-1350",
+    "termination": "Fixed decision budget; health termination and player attacks disabled for controlled boss reward evaluation",
+    "randomization": "Counter-keyed seed/fight/decision/channel; matched exogenous draws across methods",
+    "unknownProtection": "Confidence/directional evidence only; no calibrated unknown-strategy likelihood detector",
+    "runtime": "6000.5.9f1",
+    "createdUtc": "2026-12-12T11:28:31.6914950Z",
+    "sourceSha256": "fa9e1522eaa936761f715e0168a34c08ea163b8044b8c4401564c0bbf24f0fb5",
+    "telegraph": 0.800000011920929,
+    "outcome": 0.20000000298023225,
+    "recovery": 0.8500000238418579,
+    "attackCooldown": 2.4000000953674318
+}

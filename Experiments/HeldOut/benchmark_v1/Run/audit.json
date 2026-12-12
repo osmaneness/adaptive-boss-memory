@@ -1,0 +1,11 @@
+{
+    "protocol": "heldout-synthetic-benchmark-v1",
+    "sourceSha256": "5c684bda2523d614da9ea269b369ed05e76437276b0023475cd520b567f26a3c",
+    "conditions": 4800,
+    "fights": 14400,
+    "decisions": 691200,
+    "violations": 0,
+    "seedsPerCell": 50,
+    "meanSelectionMs": 0.0017686851788312197,
+    "p95SelectionMs": 0.0027000000700354578
+}

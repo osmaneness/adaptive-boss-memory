@@ -1,0 +1,10 @@
+{
+  "conditions": 864,
+  "fights": 2592,
+  "decisions": 124416,
+  "adaptation_events": 2160,
+  "paired_cells": 72,
+  "status": "passed",
+  "reference_regression_decisions": 10368,
+  "reference_regression_mismatches": 0
+}

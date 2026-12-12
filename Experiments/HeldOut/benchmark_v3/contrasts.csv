@@ -1,0 +1,6 @@
+id,scenario,contrast,role,n_seeds,mean,ci95_low,ci95_high,positive_seeds,negative_seeds,verdict
+C1,ABA,B3_HMM_Memory - B4_Window_Memory,primary,50,-1.4629501314071072e-18,-0.009162008593217948,0.009162008593217945,20,23,Pratik olarak eşdeğer (±2 puan içinde)
+C3,ABA,B3_HMM_Memory - B2_HMM,secondary,50,0.049444444444444444,0.03891296413214503,0.059975924756743855,46,4,Sıfırdan büyük
+C4,ABA,B4_Window_Memory - B2_HMM,secondary,50,0.049444444444444444,0.037856415912887964,0.06103247297600092,47,3,Sıfırdan büyük
+H1,ABC,B3_HMM_Memory - B2_HMM,harm,50,-0.005138888888888888,-0.009802610892216792,-0.00047516688556098474,1,7,Zarar sınırı karşılandı
+H2,ABC,B4_Window_Memory - B2_HMM,harm,50,-0.0072222222222222245,-0.018798720647435655,0.004354276202991205,5,12,Zarar sınırı karşılandı

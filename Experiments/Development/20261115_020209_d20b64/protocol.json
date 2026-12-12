@@ -1,0 +1,80 @@
+{
+    "protocol": "development-diversity-v2",
+    "families": [
+        "Reference",
+        "FastConsistent",
+        "SlowNoisy",
+        "AttackAware"
+    ],
+    "schedules": [
+        "Stationary",
+        "AbruptReturn",
+        "GradualSwitch"
+    ],
+    "playerPolicies": [
+        {
+            "name": "Reference",
+            "preferred": 0.8,
+            "opposite": 0.13,
+            "missedReaction": 0.06,
+            "latencyMin": 0.1599999964237213,
+            "latencyMax": 0.6200000047683716,
+            "targetedSideAvoidance": 0.0
+        },
+        {
+            "name": "FastConsistent",
+            "preferred": 0.9,
+            "opposite": 0.06,
+            "missedReaction": 0.02,
+            "latencyMin": 0.10000000149011612,
+            "latencyMax": 0.3499999940395355,
+            "targetedSideAvoidance": 0.0
+        },
+        {
+            "name": "SlowNoisy",
+            "preferred": 0.62,
+            "opposite": 0.23,
+            "missedReaction": 0.15,
+            "latencyMin": 0.41999998688697817,
+            "latencyMax": 0.8999999761581421,
+            "targetedSideAvoidance": 0.0
+        },
+        {
+            "name": "AttackAware",
+            "preferred": 0.72,
+            "opposite": 0.18,
+            "missedReaction": 0.05,
+            "latencyMin": 0.20000000298023225,
+            "latencyMax": 0.550000011920929,
+            "targetedSideAvoidance": 0.35
+        }
+    ],
+    "seeds": [
+        101,
+        102,
+        103
+    ],
+    "windows": [
+        5,
+        10,
+        15
+    ],
+    "decisionsPerFight": 48,
+    "earlyDecisions": 12,
+    "dt": 0.01666666753590107,
+    "scenarios": [
+        "ABA",
+        "ABC"
+    ],
+    "trainingStatus": "Hand-set HMM pilot; no fitted model; development data only",
+    "termination": "Fixed decision budget; health termination and player attacks disabled for controlled boss reward evaluation",
+    "randomization": "Counter-keyed seed/fight/decision/channel; matched exogenous draws across methods",
+    "unknownProtection": "Confidence/directional evidence only; no calibrated unknown-strategy likelihood detector",
+    "runtime": "6000.5.9f1",
+    "createdUtc": "2026-11-15T02:02:09.4503407Z",
+    "sourceSha256": "c9fc74b6c935ed711d2b6d9b09b40a8255a729e9e9fe0e22028e4d2fc596ff7d",
+    "telegraph": 0.800000011920929,
+    "outcome": 0.20000000298023225,
+    "recovery": 0.8500000238418579,
+    "attackCooldown": 2.4000000953674318
+}

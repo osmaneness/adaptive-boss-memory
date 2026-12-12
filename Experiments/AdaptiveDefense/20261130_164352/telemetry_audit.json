@@ -1,0 +1,18 @@
+{
+  "rows_checked": 96,
+  "conditions": 6,
+  "checks": [
+    "CSV counts",
+    "damage sums",
+    "avoided counts",
+    "empty memory in every condition",
+    "baseline Hold only",
+    "impact after start"
+  ],
+  "source_sha256": {
+    "AdaptiveDefense.cs": "e9a93e339944143175f6e78f28fc9bf43412f16820e9a34d079791c152adc6e7",
+    "BossArena.cs": "b6074a7472771034bdd0ba34b198ab5a601715bab9977b82c917b780df30ade6",
+    "BossArenaDefense.cs": "5c4a0083bc9660f005f2de4a3599c2fa99c0a226f1876eaa60a1e0a18bd8e968",
+    "DefensePilotRunner.cs": "edb23046c4ae91568d5042fe415f98b82618847de2e0a370125d92f02cee5bfa"
+  }
+}

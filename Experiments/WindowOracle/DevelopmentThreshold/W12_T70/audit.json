@@ -1,0 +1,11 @@
+{
+    "protocol": "window-threshold-development-v1-W12_T70",
+    "sourceSha256": "a252b45e34ccd5532bd0cf8ba629736aa57bf05d78b6350ab8e2b1d9c9d95728",
+    "conditions": 1440,
+    "fights": 4320,
+    "decisions": 207360,
+    "violations": 0,
+    "seedsPerCell": 20,
+    "meanSelectionMs": 0.0004393619892653078,
+    "p95SelectionMs": 0.0006000000284984708
+}

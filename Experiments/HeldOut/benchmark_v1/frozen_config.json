@@ -1,0 +1,111 @@
+{
+  "protocol": "heldout-synthetic-benchmark-v1",
+  "families": [
+    "Reference",
+    "FastConsistent",
+    "SlowNoisy",
+    "AttackAware"
+  ],
+  "schedules": [
+    "Stationary",
+    "AbruptReturn",
+    "GradualSwitch"
+  ],
+  "playerPolicies": [],
+  "hmm": {
+    "id": "completed-dodge-old-emission-v1",
+    "transition": [
+      0.98252307245113,
+      0.017476927548869994,
+      0.027326440177252585,
+      0.9726735598227474
+    ],
+    "emission": [
+      0.5875084330504563,
+      0.10797855342115542,
+      0.3045130135283884,
+      0.11303911175584444,
+      0.5991184511521509,
+      0.2878424370920047
+    ],
+    "initial": [
+      0.5,
+      0.5
+    ],
+    "actionEmission": [],
+    "observationPolicy": "outcome-close-v1"
+  },
+  "seeds": [
+    901,
+    902,
+    903,
+    904,
+    905,
+    906,
+    907,
+    908,
+    909,
+    910,
+    911,
+    912,
+    913,
+    914,
+    915,
+    916,
+    917,
+    918,
+    919,
+    920,
+    921,
+    922,
+    923,
+    924,
+    925,
+    926,
+    927,
+    928,
+    929,
+    930,
+    931,
+    932,
+    933,
+    934,
+    935,
+    936,
+    937,
+    938,
+    939,
+    940,
+    941,
+    942,
+    943,
+    944,
+    945,
+    946,
+    947,
+    948,
+    949,
+    950
+  ],
+  "windows": [
+    15
+  ],
+  "decisionsPerFight": 48,
+  "earlyDecisions": 12,
+  "dt": 0.01666666753590107,
+  "scenarios": [
+    "ABA",
+    "ABC"
+  ],
+  "trainingStatus": "Frozen learned HMM from seeds 201-220; outcome-close observations; no refit or action-conditioned emissions; untouched synthetic test seeds 901-950",
+  "termination": "Fixed decision budget; health termination and player attacks disabled for controlled boss reward evaluation",
+  "randomization": "Counter-keyed seed/fight/decision/channel; matched exogenous draws across methods",
+  "unknownProtection": "Confidence/directional evidence only; no calibrated unknown-strategy likelihood detector",
+  "runtime": "",
+  "createdUtc": "",
+  "sourceSha256": "",
+  "telegraph": 0.800000011920929,
+  "outcome": 0.20000000298023224,
+  "recovery": 0.8500000238418579,
+  "attackCooldown": 2.4000000953674316
+}

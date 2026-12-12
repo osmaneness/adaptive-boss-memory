@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="650" viewBox="0 0 1160 650">
+<rect width="100%" height="100%" fill="#f5f7fb"/>
+<text x="45" y="52" font-family="Arial" font-size="28" font-weight="bold" fill="#14253b">HMM’ye ulaşan nötr gözlemler</text>
+<text x="45" y="88" font-family="Arial" font-size="17" fill="#516174">46.080 eğitim kararı · Nötr = tamamlanmış yatay kaçınma gözlenmedi</text>
+<text x="290" y="145" text-anchor="middle" font-family="Arial" font-size="18">Sağ hedef</text>
+<text x="460" y="145" text-anchor="middle" font-family="Arial" font-size="18">Sol hedef</text>
+<text x="630" y="145" text-anchor="middle" font-family="Arial" font-size="18">Alan darbesi</text>
+<text x="800" y="145" text-anchor="middle" font-family="Arial" font-size="18">Doğrusal</text>
+<text x="970" y="145" text-anchor="middle" font-family="Arial" font-size="18">Konum darbesi</text>
+<text x="190" y="213" text-anchor="end" font-family="Arial" font-size="18">AttackAware</text>
+<rect x="210" y="170" width="158" height="78" rx="6" fill="rgb(195,218,225)"/>
+<text x="289" y="205" text-anchor="middle" font-family="Arial" font-size="23" fill="#14253b">%16.5</text>
+<text x="289" y="230" text-anchor="middle" font-family="Arial" font-size="14" fill="#516174">n=2184</text>
+<rect x="380" y="170" width="158" height="78" rx="6" fill="rgb(198,220,227)"/>
+<text x="459" y="205" text-anchor="middle" font-family="Arial" font-size="23" fill="#14253b">%15.3</text>
+<text x="459" y="230" text-anchor="middle" font-family="Arial" font-size="14" fill="#516174">n=2037</text>
+<rect x="550" y="170" width="158" height="78" rx="6" fill="rgb(195,218,225)"/>
+<text x="629" y="205" text-anchor="middle" font-family="Arial" font-size="23" fill="#14253b">%16.8</text>
+<text x="629" y="230" text-anchor="middle" font-family="Arial" font-size="14" fill="#516174">n=1925</text>
+<rect x="720" y="170" width="158" height="78" rx="6" fill="rgb(197,219,226)"/>
+<text x="799" y="205" text-anchor="middle" font-family="Arial" font-size="23" fill="#14253b">%15.6</text>
+<text x="799" y="230" text-anchor="middle" font-family="Arial" font-size="14" fill="#516174">n=3342</text>
+<rect x="890" y="170" width="158" height="78" rx="6" fill="rgb(201,222,228)"/>
+<text x="969" y="205" text-anchor="middle" font-family="Arial" font-size="23" fill="#14253b">%13.8</text>
+<text x="969" y="230" text-anchor="middle" font-family="Arial" font-size="14" fill="#516174">n=2032</text>
+<text x="190" y="308" text-anchor="end" font-family="Arial" font-size="18">FastConsistent</text>
+<rect x="210" y="265" width="158" height="78" rx="6" fill="rgb(215,231,236)"/>
+<text x="289" y="300" text-anchor="middle" font-family="Arial" font-size="23" fill="#14253b">%6.6</text>
+<text x="289" y="325" text-anchor="middle" font-family="Arial" font-size="14" fill="#516174">n=2422</text>
+<rect x="380" y="265" width="158" height="78" rx="6" fill="rgb(215,231,236)"/>
+<text x="459" y="300" text-anchor="middle" font-family="Arial" font-size="23" fill="#14253b">%6.6</text>
+<text x="459" y="325" text-anchor="middle" font-family="Arial" font-size="14" fill="#516174">n=2157</text>
+<rect x="550" y="265" width="158" height="78" rx="6" fill="rgb(218,233,238)"/>
+<text x="629" y="300" text-anchor="middle" font-family="Arial" font-size="23" fill="#14253b">%5.3</text>
+<text x="629" y="325" text-anchor="middle" font-family="Arial" font-size="14" fill="#516174">n=1840</text>
+<rect x="720" y="265" width="158" height="78" rx="6" fill="rgb(217,232,237)"/>
+<text x="799" y="300" text-anchor="middle" font-family="Arial" font-size="23" fill="#14253b">%5.9</text>
+<text x="799" y="325" text-anchor="middle" font-family="Arial" font-size="14" fill="#516174">n=3200</text>
+<rect x="890" y="265" width="158" height="78" rx="6" fill="rgb(214,230,236)"/>
+<text x="969" y="300" text-anchor="middle" font-family="Arial" font-size="23" fill="#14253b">%7.2</text>
+<text x="969" y="325" text-anchor="middle" font-family="Arial" font-size="14" fill="#516174">n=1901</text>
+<text x="190" y="403" text-anchor="end" font-family="Arial" font-size="18">Reference</text>
+<rect x="210" y="360" width="158" height="78" rx="6" fill="rgb(192,216,223)"/>
+<text x="289" y="395" text-anchor="middle" font-family="Arial" font-size="23" fill="#14253b">%18.4</text>
+<text x="289" y="420" text-anchor="middle" font-family="Arial" font-size="14" fill="#516174">n=2343</text>
+<rect x="380" y="360" width="158" height="78" rx="6" fill="rgb(191,215,223)"/>
+<text x="459" y="395" text-anchor="middle" font-family="Arial" font-size="23" fill="#14253b">%19.0</text>
+<text x="459" y="420" text-anchor="middle" font-family="Arial" font-size="14" fill="#516174">n=2113</text>
+<rect x="550" y="360" width="158" height="78" rx="6" fill="rgb(168,200,210)"/>
+<text x="629" y="395" text-anchor="middle" font-family="Arial" font-size="23" fill="#14253b">%30.3</text>
+<text x="629" y="420" text-anchor="middle" font-family="Arial" font-size="14" fill="#516174">n=1844</text>
+<rect x="720" y="360" width="158" height="78" rx="6" fill="rgb(187,213,221)"/>
+<text x="799" y="395" text-anchor="middle" font-family="Arial" font-size="23" fill="#14253b">%20.8</text>
+<text x="799" y="420" text-anchor="middle" font-family="Arial" font-size="14" fill="#516174">n=3252</text>
+<rect x="890" y="360" width="158" height="78" rx="6" fill="rgb(187,213,221)"/>
+<text x="969" y="395" text-anchor="middle" font-family="Arial" font-size="23" fill="#14253b">%20.7</text>
+<text x="969" y="420" text-anchor="middle" font-family="Arial" font-size="14" fill="#516174">n=1968</text>
+<text x="190" y="498" text-anchor="end" font-family="Arial" font-size="18">SlowNoisy</text>
+<rect x="210" y="455" width="158" height="78" rx="6" fill="rgb(81,143,162)"/>
+<text x="289" y="490" text-anchor="middle" font-family="Arial" font-size="23" fill="white">%73.9</text>
+<text x="289" y="515" text-anchor="middle" font-family="Arial" font-size="14" fill="white">n=2018</text>
+<rect x="380" y="455" width="158" height="78" rx="6" fill="rgb(82,144,163)"/>
+<text x="459" y="490" text-anchor="middle" font-family="Arial" font-size="23" fill="white">%73.3</text>
+<text x="459" y="515" text-anchor="middle" font-family="Arial" font-size="14" fill="white">n=1915</text>
+<rect x="550" y="455" width="158" height="78" rx="6" fill="rgb(64,133,153)"/>
+<text x="629" y="490" text-anchor="middle" font-family="Arial" font-size="23" fill="white">%82.1</text>
+<text x="629" y="515" text-anchor="middle" font-family="Arial" font-size="14" fill="white">n=1916</text>
+<rect x="720" y="455" width="158" height="78" rx="6" fill="rgb(78,142,161)"/>
+<text x="799" y="490" text-anchor="middle" font-family="Arial" font-size="23" fill="white">%75.3</text>
+<text x="799" y="515" text-anchor="middle" font-family="Arial" font-size="14" fill="white">n=3458</text>
+<rect x="890" y="455" width="158" height="78" rx="6" fill="rgb(78,142,161)"/>
+<text x="969" y="490" text-anchor="middle" font-family="Arial" font-size="23" fill="white">%75.3</text>
+<text x="969" y="515" text-anchor="middle" font-family="Arial" font-size="14" fill="white">n=2213</text>
+<text x="45" y="600" font-family="Arial" font-size="16" fill="#516174">Yavaş tepkilerde yatay kaçınma darbe anına yetişmeyebilir; nötr gözlem tek bir davranış değildir.</text>
+<text x="45" y="629" font-family="Arial" font-size="14" fill="#516174">Gözlemsel oranlar; saldırıların nedensel etkisi olarak yorumlanmamalıdır.</text></svg>

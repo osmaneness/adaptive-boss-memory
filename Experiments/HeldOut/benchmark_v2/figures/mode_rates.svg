@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" font-family="sans-serif" font-size="12">
+<text x="180" y="22" font-size="14" font-weight="bold">3. karşılaşma, ilk 12 karar isabet oranı</text>
+<text x="172" y="62" text-anchor="end">B0 kural</text>
+<rect x="180" y="40" width="182.7" height="18" fill="#2f6fb2"/>
+<text x="368.7" y="53">ABA %22.8</text>
+<rect x="180" y="60" width="357.7" height="18" fill="#c7832d"/>
+<text x="543.7" y="73">ABC %44.7</text>
+<text x="172" y="110" text-anchor="end">B1 SW-UCB</text>
+<rect x="180" y="88" width="286.3" height="18" fill="#2f6fb2"/>
+<text x="472.3" y="101">ABA %35.8</text>
+<rect x="180" y="108" width="286.3" height="18" fill="#c7832d"/>
+<text x="472.3" y="121">ABC %35.8</text>
+<text x="172" y="158" text-anchor="end">B2 HMM</text>
+<rect x="180" y="136" width="285.3" height="18" fill="#2f6fb2"/>
+<text x="471.3" y="149">ABA %35.7</text>
+<rect x="180" y="156" width="284.7" height="18" fill="#c7832d"/>
+<text x="470.7" y="169">ABC %35.6</text>
+<text x="172" y="206" text-anchor="end">B3 HMM+bellek</text>
+<rect x="180" y="184" width="332.3" height="18" fill="#2f6fb2"/>
+<text x="518.3" y="197">ABA %41.5</text>
+<rect x="180" y="204" width="284.1" height="18" fill="#c7832d"/>
+<text x="470.1" y="217">ABC %35.5</text>
+<text x="172" y="254" text-anchor="end">B4 pencere+bellek</text>
+<rect x="180" y="232" width="300.9" height="18" fill="#2f6fb2"/>
+<text x="486.9" y="245">ABA %37.6</text>
+<rect x="180" y="252" width="286.3" height="18" fill="#c7832d"/>
+<text x="472.3" y="265">ABC %35.8</text>
+<text x="172" y="302" text-anchor="end">B5 oracle+bellek</text>
+<rect x="180" y="280" width="339.8" height="18" fill="#2f6fb2"/>
+<text x="525.8" y="293">ABA %42.5</text>
+<rect x="180" y="300" width="286.3" height="18" fill="#c7832d"/>
+<text x="472.3" y="313">ABC %35.8</text>
+</svg>

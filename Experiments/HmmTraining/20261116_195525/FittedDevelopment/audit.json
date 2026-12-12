@@ -1,0 +1,11 @@
+{
+    "protocol": "development-diversity-v2",
+    "sourceSha256": "24425a1815b6dca256b04daab5e28dd20c6b12dfcc669a940747b4586d442d4a",
+    "conditions": 864,
+    "fights": 2592,
+    "decisions": 124416,
+    "violations": 0,
+    "seedsPerCell": 3,
+    "meanSelectionMs": 0.0015230003045871854,
+    "p95SelectionMs": 0.0024999999441206457
+}

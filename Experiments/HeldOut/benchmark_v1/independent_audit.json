@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "conditions": 4800,
+  "fights": 14400,
+  "decisions": 691200,
+  "late_completed_observations": 58390,
+  "geometry_ambiguous_rows": 0,
+  "freeze_hashes": "matched",
+  "first_fight_parity": "passed",
+  "findings": {
+    "primary_ci_above_zero": true,
+    "primary_point_exceeds_2pp": true,
+    "ABC_lower_bound_above_minus2pp": true
+  }
+}

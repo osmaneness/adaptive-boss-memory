@@ -1,0 +1,4 @@
+PASS timing boundary, future exclusion, first-fight parity, real late observations, pre-update evidence, no selection leakage
+9 learning-core checks passed
+12 experiment checks passed
+Player diversity checks passed for all 12 family/schedule combinations, change labels, attack response, mixed recall accounting and censored detection

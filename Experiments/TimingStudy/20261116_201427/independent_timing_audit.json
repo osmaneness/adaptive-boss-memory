@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "training_decisions": 46080,
+  "validation_decisions": 69120,
+  "interactive_fights": 5184,
+  "interactive_decisions": 248832,
+  "physics_and_hit_regression": "unchanged",
+  "posterior_recursions": "all three reproduced",
+  "new_observations": "completed by existing outcome close"
+}

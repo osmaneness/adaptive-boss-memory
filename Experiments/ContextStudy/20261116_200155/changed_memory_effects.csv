@@ -1,0 +1,7 @@
+family,schedule,scenario,window,pooled_memory_effect,context_memory_effect
+Reference,GradualSwitch,ABA,5,-0.027778,0.0
+AttackAware,Stationary,ABA,15,0.083333,0.055556
+AttackAware,AbruptReturn,ABA,5,-0.027778,0.0
+AttackAware,AbruptReturn,ABA,10,0.027778,0.055556
+AttackAware,AbruptReturn,ABA,15,0.083333,0.055556
+AttackAware,GradualSwitch,ABA,15,0.083333,0.055556

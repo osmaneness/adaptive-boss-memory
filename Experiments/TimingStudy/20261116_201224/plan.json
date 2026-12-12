@@ -1,0 +1,43 @@
+{
+    "protocol": "completed-dodge-outcome-close-development-v1",
+    "trainingSeeds": [
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220
+    ],
+    "validationSeeds": [
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309,
+        310
+    ],
+    "observations": "Accept only completed physical displacement. Dodge must start between attack selection and impact and finish by outcome close. Never infer intended direction from planned dodge or future motion.",
+    "variants": "Strict/pooled baseline; extended/old-pooled sensing ablation; extended/refitted model. Attack-specific emissions not used.",
+    "timing": "Unchanged .8 s telegraph, .2 s outcome, .85 s recovery. Filter/reward update follows evidence collection. No later attack sees future evidence.",
+    "estimator": "Supervised counts on known synthetic labels, alpha=1, fixed .5/.5 initial. Same training labels and seeds as previous stage.",
+    "caveat": "Reused validation seeds are development data; no final test or human data. Expanded observation budget is an explicit method change.",
+    "sourceSha256": "8f215515460519f4a2b57e4396474f261e635ec46ff9f9bb82995f83f2fe29cc"
+}

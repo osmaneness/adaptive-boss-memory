@@ -1,0 +1,6 @@
+id,endpoint,contrast,role,n_seeds,mean,ci95_low,ci95_high,positive_seeds,negative_seeds,verdict
+H1,early,B3_HMM_Memory - B2_HMM,primary harm,50,-0.00625,-0.02140287084709288,0.00890287084709288,21,26,Zarar sınırı karşılanmadı
+H2,early,B4_Window_Memory - B2_HMM,primary harm,50,-0.03944444444444445,-0.05447717937767539,-0.024411709511213506,10,39,Zarar sınırı karşılanmadı
+F1,fight,B3_HMM_Memory - B2_HMM,secondary,50,-0.01767361111111111,-0.02389526628709286,-0.011451955935129356,9,41,Sıfırdan küçük
+F2,fight,B4_Window_Memory - B2_HMM,secondary,50,-0.057569444444444444,-0.06392748699445916,-0.051211401894429735,1,49,Sıfırdan küçük
+O1,early,B5_Oracle_Memory - B2_HMM,descriptive,50,0.0029166666666666664,0.000521326624391567,0.005312006708941766,6,0,Sıfırdan büyük

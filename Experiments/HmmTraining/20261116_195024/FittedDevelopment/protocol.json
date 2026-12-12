@@ -1,0 +1,101 @@
+{
+    "protocol": "development-diversity-v2",
+    "families": [
+        "Reference",
+        "FastConsistent",
+        "SlowNoisy",
+        "AttackAware"
+    ],
+    "schedules": [
+        "Stationary",
+        "AbruptReturn",
+        "GradualSwitch"
+    ],
+    "playerPolicies": [
+        {
+            "name": "Reference",
+            "preferred": 0.8,
+            "opposite": 0.13,
+            "missedReaction": 0.06,
+            "latencyMin": 0.1599999964237213,
+            "latencyMax": 0.6200000047683716,
+            "targetedSideAvoidance": 0.0
+        },
+        {
+            "name": "FastConsistent",
+            "preferred": 0.9,
+            "opposite": 0.06,
+            "missedReaction": 0.02,
+            "latencyMin": 0.10000000149011612,
+            "latencyMax": 0.3499999940395355,
+            "targetedSideAvoidance": 0.0
+        },
+        {
+            "name": "SlowNoisy",
+            "preferred": 0.62,
+            "opposite": 0.23,
+            "missedReaction": 0.15,
+            "latencyMin": 0.41999998688697817,
+            "latencyMax": 0.8999999761581421,
+            "targetedSideAvoidance": 0.0
+        },
+        {
+            "name": "AttackAware",
+            "preferred": 0.72,
+            "opposite": 0.18,
+            "missedReaction": 0.05,
+            "latencyMin": 0.20000000298023225,
+            "latencyMax": 0.550000011920929,
+            "targetedSideAvoidance": 0.35
+        }
+    ],
+    "hmm": {
+        "id": "supervised-synthetic-v1",
+        "transition": [
+            0.98252307245113,
+            0.017476927548869996,
+            0.027326440177252586,
+            0.9726735598227474
+        ],
+        "emission": [
+            0.5875084330504563,
+            0.10797855342115542,
+            0.30451301352838835,
+            0.11303911175584444,
+            0.5991184511521509,
+            0.2878424370920047
+        ],
+        "initial": [
+            0.5,
+            0.5
+        ]
+    },
+    "seeds": [
+        101,
+        102,
+        103
+    ],
+    "windows": [
+        5,
+        10,
+        15
+    ],
+    "decisionsPerFight": 48,
+    "earlyDecisions": 12,
+    "dt": 0.01666666753590107,
+    "scenarios": [
+        "ABA",
+        "ABC"
+    ],
+    "trainingStatus": "Supervised synthetic-label HMM; seeds 201-220; Laplace alpha=1; fixed initial .5/.5; validation 301-310 is not a final test",
+    "termination": "Fixed decision budget; health termination and player attacks disabled for controlled boss reward evaluation",
+    "randomization": "Counter-keyed seed/fight/decision/channel; matched exogenous draws across methods",
+    "unknownProtection": "Confidence/directional evidence only; no calibrated unknown-strategy likelihood detector",
+    "runtime": "6000.5.9f1",
+    "createdUtc": "2026-11-16T19:50:26.9154782Z",
+    "sourceSha256": "adbaa55d72032903fe1c9c2b4460b92547601eb463beda869b98a77ae81e451f",
+    "telegraph": 0.800000011920929,
+    "outcome": 0.20000000298023225,
+    "recovery": 0.8500000238418579,
+    "attackCooldown": 2.4000000953674318
+}

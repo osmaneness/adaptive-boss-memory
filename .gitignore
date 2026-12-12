@@ -1,0 +1,43 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Bb]uild/
+/[Bb]uilds/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+*.csproj
+*.sln
+*.slnx
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.apk
+*.unitypackage
+.vs/
+.vscode/
+.idea/
+*_BurstDebugInformation_DoNotShip/
+
+# Local backups (full copies of Assets/Thesis)
+/Backups/
+
+# Raw experiment logs: too large for GitHub (up to 290 MB per file). They can be regenerated
+# from the frozen configs and source snapshots; summaries (fights, contrasts, RESULTS) are kept.
+decisions.csv
+adaptation_events.csv
+Experiments/**/logs/
+
+# Tool runtimes and local agent settings (not part of the project)
+/.work/
+/.claude/
+.env
+*.env
+
+# Packaged demo builds (share via GitHub Releases instead)
+*.zip

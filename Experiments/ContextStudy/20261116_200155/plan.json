@@ -1,0 +1,43 @@
+{
+    "protocol": "action-conditioned-hmm-development-v1",
+    "trainingRun": "Experiments/HmmTraining/20261116_195525",
+    "trainingSeeds": [
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220
+    ],
+    "validationSeeds": [
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309,
+        310
+    ],
+    "priorStrength": 30.0,
+    "estimate": "(action/state/observation counts + 30 * pooled emission) / (action/state counts + 30)",
+    "inference": "Attack-conditioned emission only. Transition and initial copied from pooled model. No family, truth, latency, reward or future input.",
+    "caveat": "Validation seeds have been examined before; this is iterative development, not a fresh confirmatory test. Repeated model comparisons and synthetic labels limit inference.",
+    "sourceSha256": "cd7c51ad9ae5917aa276ee85f6fc86f3fea2648a95ed1bc8d98885b10470d4fb"
+}

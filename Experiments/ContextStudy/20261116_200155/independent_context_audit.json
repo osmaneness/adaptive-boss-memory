@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "training": 46080,
+  "validation": 69120,
+  "development": 124416,
+  "posterior_replay": "reproduced",
+  "previous_pooled_replay": "unchanged",
+  "B0_B1_trajectories": "unchanged",
+  "changed_memory_cells": 6
+}

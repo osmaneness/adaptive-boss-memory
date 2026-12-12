@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="650" viewBox="0 0 1160 650">
+<rect width="100%" height="100%" fill="#f5f7fb"/>
+<text x="45" y="52" font-family="Arial" font-size="28" font-weight="bold" fill="#14253b">Saldırı türünü bilmek strateji tanımayı iyileştiriyor mu?</text>
+<text x="45" y="88" font-family="Arial" font-size="17" fill="#516174">Saldırıya bağlı HMM − ortak HMM · 10 seed · Eşlenik %95 t aralığı · Geliştirme karşılaştırması</text>
+<line x1="635.1553827646226" x2="635.1553827646226" y1="140" y2="530" stroke="#93a1b4" stroke-dasharray="5 5"/>
+<text x="200" y="191" text-anchor="end" font-family="Arial" font-size="19">AttackAware</text>
+<line x1="506.305800355205" x2="786.5787607104106" y1="185" y2="185" stroke="#147e87" stroke-width="4"/>
+<circle cx="646.4422805328079" cy="185" r="7" fill="#147e87"/>
+<text x="950" y="191" font-family="Arial" font-size="19">+0.08 puan</text>
+<text x="200" y="286" text-anchor="end" font-family="Arial" font-size="19">FastConsistent</text>
+<line x1="574.62627358183" x2="632.3430955170045" y1="280" y2="280" stroke="#147e87" stroke-width="4"/>
+<circle cx="603.4846845494174" cy="280" r="7" fill="#147e87"/>
+<text x="950" y="286" font-family="Arial" font-size="19">-0.24 puan</text>
+<text x="200" y="381" text-anchor="end" font-family="Arial" font-size="19">Reference</text>
+<line x1="538.7214445914666" x2="652.5810365604841" y1="375" y2="375" stroke="#147e87" stroke-width="4"/>
+<circle cx="595.6512405759754" cy="375" r="7" fill="#147e87"/>
+<text x="950" y="381" font-family="Arial" font-size="19">-0.30 puan</text>
+<text x="200" y="476" text-anchor="end" font-family="Arial" font-size="19">SlowNoisy</text>
+<line x1="373.4212392895893" x2="613.3693927492791" y1="470" y2="470" stroke="#147e87" stroke-width="4"/>
+<circle cx="493.3953160194342" cy="470" r="7" fill="#147e87"/>
+<text x="950" y="476" font-family="Arial" font-size="19">-1.06 puan</text>
+<text x="240.0" y="557" text-anchor="middle" font-family="Arial" font-size="16">-3.0</text>
+<text x="376.0" y="557" text-anchor="middle" font-family="Arial" font-size="16">-1.9</text>
+<text x="512.0" y="557" text-anchor="middle" font-family="Arial" font-size="16">-0.9</text>
+<text x="648.0" y="557" text-anchor="middle" font-family="Arial" font-size="16">+0.1</text>
+<text x="784.0000000000001" y="557" text-anchor="middle" font-family="Arial" font-size="16">+1.1</text>
+<text x="920.0" y="557" text-anchor="middle" font-family="Arial" font-size="16">+2.1</text>
+<text x="240" y="601" font-family="Arial" font-size="16" fill="#516174">Negatif: ortak model daha doğru. Pozitif: saldırıya bağlı model daha doğru.</text>
+<text x="45" y="631" font-family="Arial" font-size="14" fill="#516174">Doğrulama seed’leri yeniden kullanıldı; nihai test değildir. Çoklu karşılaştırma düzeltmesi yoktur.</text></svg>

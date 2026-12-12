@@ -1,0 +1,45 @@
+{
+    "protocol": "defense-development-pilot",
+    "families": [
+        "Reference",
+        "FastConsistent",
+        "SlowNoisy",
+        "AttackAware"
+    ],
+    "schedules": [
+        "Stationary",
+        "AbruptReturn",
+        "GradualSwitch"
+    ],
+    "scenarios": [
+        "ABA",
+        "ABC"
+    ],
+    "modes": [
+        "D0_Rules",
+        "D1_UCB",
+        "D2_HMM",
+        "D3_HMM_ProfileMemory",
+        "D4_PlayerMemory",
+        "D5_Oracle_ProfileMemory"
+    ],
+    "seeds": [
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010
+    ],
+    "attacksPerFight": 48,
+    "earlyAttacks": 12,
+    "dt": 0.01666666753590107,
+    "hmmStatus": "Hand-set pilot HMM parameters (0.94 stay, 0.75/0.10/0.15 emission); not fitted for defense",
+    "runtime": "6000.5.9f1",
+    "createdUtc": "2026-12-12T11:38:01.0224169Z",
+    "sourceSha256": "a12653dc9cf105d62ac94b1d44e7ca84c5aa6d7c3c2b7b4da6c8cbd752b9e132"
+}

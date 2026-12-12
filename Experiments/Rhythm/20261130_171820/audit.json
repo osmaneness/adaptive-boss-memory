@@ -1,0 +1,35 @@
+{
+  "attacks_checked": 96,
+  "forecasts_checked": 15,
+  "checks": [
+    "damage and avoided sums",
+    "fresh memory",
+    "reactive learner ON in both variants",
+    "strict pre-windup timing",
+    "observed timestamps only",
+    "window mean/CV reconstructed from past attacks",
+    "no duplicate preparation",
+    "one resolved outcome per forecast",
+    "no preparation during previous unresolved melee"
+  ],
+  "source_sha256": {
+    "AdaptiveDefense.cs": "e9a93e339944143175f6e78f28fc9bf43412f16820e9a34d079791c152adc6e7",
+    "AttackRhythm.cs": "9061b13451673f604826f3953331bef5ae25d10273b1b353d42d1c60c992379a",
+    "BossArena.cs": "b2bcb82a4df3e285055bfbd11fb18bb518bdb30139283379e71d3692e52a76a2",
+    "BossArenaDefense.cs": "f0d25c4ec6bbdd25341229840f01bcc2d41e7aa398bcd82a9323a8658486324d",
+    "BossArenaRhythm.cs": "81d35c1164727cce440b22c63503105b54d90a15f6660b1b0453abaa91a18738",
+    "BossBatchRunner.cs": "0364d49f30a7fad1ebb0bb5646d4aa9938eb7212309ecc945ecec1701ae7e775",
+    "BossCombatRules.cs": "c65d31d29a104f62eb846987c6119e502b6edcac392b16d2ebfcae343d588572",
+    "BossExperiment.cs": "b59ac84af7b20c8ab54c67eac9bdf697fd4f8379ec8dd7400cde82245f61c88b",
+    "BossLearning.cs": "9f178e739f3a22643974794f24cf709a2e94e435516cde524ea0609e2d978ce8",
+    "DefensePilotRunner.cs": "5a37f55865acda49dd13f7f116ba78d96ca5ff5ecf68db91a010f28d1590dc9b",
+    "DiversityReport.cs": "ce00f85450accaa7de3d7af77880f630735e7ac97551e7ecba57ab9ad7ca87a4",
+    "HmmFitting.cs": "07011e55d0b05198833b510a2df31111a955ca80573670481d9f42e1fa1e1650",
+    "HmmParameters.cs": "583a6cd647e2eababdee422ea7c9a7c23d2b522059f90465d3e68222d95fabb0",
+    "HmmTrainingPipeline.cs": "6693819bfca2c460e329f940680bc7bcd3e08ef06cad227b4e36c03c50966283",
+    "HmmTrainingReport.cs": "0bf7ec47e41bc6f0181b2a802816918eeac5c9a2cf14f94c30ec2b0de14ae037",
+    "HmmTrainingRunner.cs": "f2b8912e4bc93dddbf0329ad6600222ca5d024d26fc0aabaf695aaf4de6ce4f6",
+    "RhythmPilotRunner.cs": "1e36acb6afe2b5e41b4b27625916888b14876113ba708a35f040a9362013becc",
+    "SimulatedPlayerPolicy.cs": "f536b07060776803de70d67da73865334d534b2e2213c82c5b5137be54a6a794"
+  }
+}

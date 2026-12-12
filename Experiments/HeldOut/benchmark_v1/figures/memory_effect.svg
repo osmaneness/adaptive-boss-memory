@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="510" viewBox="0 0 1120 510">
+<rect width="100%" height="100%" fill="#f5f7fb"/>
+<text x="45" y="55" font-family="Arial" font-size="29" font-weight="bold" fill="#14253b">Bağımsız seed testinde belleğin katkısı</text>
+<text x="45" y="94" font-family="Arial" font-size="17" fill="#516174">50 eşlenik seed · B3−B2 ilk 12 karar isabet farkı · Nokta ve %95 t aralığı</text>
+<line x1="454.1559476720145" x2="454.1559476720145" y1="140" y2="345" stroke="#93a1b4" stroke-dasharray="5 5"/>
+<text x="195" y="207" font-family="Arial" font-size="23" text-anchor="end">ABA</text>
+<line x1="751.4985773044675" x2="836.4610130819965" y1="200" y2="200" stroke="#147e87" stroke-width="5"/>
+<circle cx="793.9797951932319" cy="200" r="8" fill="#147e87"/>
+<text x="930" y="207" font-family="Arial" font-size="23">+6.35 puan</text>
+<text x="195" y="317" font-family="Arial" font-size="23" text-anchor="end">ABC</text>
+<line x1="416.456950179523" x2="494.82933332661736" y1="310" y2="310" stroke="#147e87" stroke-width="5"/>
+<circle cx="455.64314175307015" cy="310" r="8" fill="#147e87"/>
+<text x="930" y="317" font-family="Arial" font-size="23">+0.03 puan</text>
+<text x="240.0" y="390" text-anchor="middle" font-family="Arial" font-size="17">-4.0</text>
+<text x="370.0" y="390" text-anchor="middle" font-family="Arial" font-size="17">-1.6</text>
+<text x="500.0" y="390" text-anchor="middle" font-family="Arial" font-size="17">+0.9</text>
+<text x="630.0" y="390" text-anchor="middle" font-family="Arial" font-size="17">+3.3</text>
+<text x="760.0" y="390" text-anchor="middle" font-family="Arial" font-size="17">+5.7</text>
+<text x="890.0" y="390" text-anchor="middle" font-family="Arial" font-size="17">+8.1</text>
+<text x="45" y="450" font-family="Arial" font-size="16" fill="#516174">Dört oyuncu ailesi ve üç davranış düzeni her seed içinde eşit ağırlıklı ortalandı.</text>
+<text x="45" y="483" font-family="Arial" font-size="15" fill="#516174">Sentetik oyuncular; insan değerlendirmesi değildir. Kullanılan seed’ler artık geliştirme için bağımsız test sayılamaz.</text></svg>

@@ -1,0 +1,31 @@
+{
+    "protocol": "development-pilot-v1",
+    "seeds": [
+        101,
+        102,
+        103
+    ],
+    "windows": [
+        5,
+        10,
+        15
+    ],
+    "decisionsPerFight": 48,
+    "earlyDecisions": 12,
+    "dt": 0.01666666753590107,
+    "scenarios": [
+        "ABA",
+        "ABC"
+    ],
+    "trainingStatus": "Hand-set HMM pilot; no fitted model; development data only",
+    "termination": "Fixed decision budget; health termination and player attacks disabled for controlled boss reward evaluation",
+    "randomization": "Counter-keyed seed/fight/decision/channel; matched exogenous draws across methods",
+    "unknownProtection": "Confidence/directional evidence only; no calibrated unknown-strategy likelihood detector",
+    "runtime": "6000.5.9f1",
+    "createdUtc": "2026-11-15T01:51:25.7752823Z",
+    "sourceSha256": "2b16161d60b3496e63cd0520ef0ea47b76aa527416b40b8644ec04e4e8a05267",
+    "telegraph": 0.800000011920929,
+    "outcome": 0.20000000298023225,
+    "recovery": 0.8500000238418579,
+    "attackCooldown": 2.4000000953674318
+}

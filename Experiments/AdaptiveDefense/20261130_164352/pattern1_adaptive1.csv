@@ -1,0 +1,17 @@
+decision,adaptive,demo,pattern,player,profile,attack_kind,context,defense,start,impact,damage,potential,avoided,counter_hit,melee_preference,mean_interval,timing_confidence,recalled_fights
+1,1,1,1,demo-frozen-v1,main,Projectile,2,Hold,0.05336,0.33336,4.00000,4,0,0,0.33333,0.00000,0.00000,0
+2,1,1,1,demo-frozen-v1,main,Projectile,2,Evade,2.56982,2.84982,0.00000,4,1,0,0.25773,2.51646,0.00000,0
+3,1,1,1,demo-frozen-v1,main,Projectile,3,Hold,5.07019,5.35019,4.00000,4,0,0,0.21485,2.51292,0.00000,0
+4,1,1,1,demo-frozen-v1,main,Projectile,3,Evade,7.58691,7.86691,0.00000,4,1,0,0.18741,2.51376,0.00000,0
+5,1,1,1,demo-frozen-v1,main,Projectile,3,Guard,10.10338,10.38338,1.20000,4,0,0,0.16848,2.51435,0.99781,0
+6,1,1,1,demo-frozen-v1,main,Projectile,3,Evade,12.60806,12.88806,0.00000,4,1,0,0.15472,2.51222,0.99749,0
+7,1,1,1,demo-frozen-v1,main,Projectile,3,Evade,15.10815,15.38815,0.00000,4,1,0,0.14435,2.50956,0.99701,0
+8,1,1,1,demo-frozen-v1,main,Projectile,3,Guard,17.60839,17.88839,1.20000,4,0,0,0.13631,2.50751,0.99694,0
+9,1,1,1,demo-frozen-v1,main,Projectile,3,Evade,20.12449,20.40449,0.00000,4,1,0,0.12994,2.50940,0.99695,0
+10,1,1,1,demo-frozen-v1,main,Projectile,3,Evade,22.62740,22.90740,0.00000,4,1,0,0.12481,2.50797,0.99710,0
+11,1,1,1,demo-frozen-v1,main,Projectile,3,Evade,25.14374,25.42374,0.00000,4,1,0,0.12061,2.50981,0.99709,0
+12,1,1,1,demo-frozen-v1,main,Projectile,3,Guard,27.66038,27.94038,1.20000,4,0,0,0.11715,2.51131,0.99720,0
+13,1,1,1,demo-frozen-v1,main,Projectile,3,Evade,30.16062,30.44062,0.00000,4,1,0,0.11426,2.50888,0.99692,0
+14,1,1,1,demo-frozen-v1,main,Projectile,3,Evade,32.66732,32.94732,0.00000,4,1,0,0.11184,2.50840,0.99726,0
+15,1,1,1,demo-frozen-v1,main,Projectile,3,Hold,35.16750,35.44749,4.00000,4,0,0,0.10979,2.50659,0.99722,0
+16,1,1,1,demo-frozen-v1,main,Projectile,3,Evade,37.66784,37.94783,0.00000,4,1,0,0.10804,2.50521,0.99734,0

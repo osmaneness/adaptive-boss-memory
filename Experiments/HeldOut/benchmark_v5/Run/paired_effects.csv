@@ -1,0 +1,13 @@
+family,schedule,scenario,window,n,mean_B3_minus_B2,ci95_lower,ci95_upper
+Reference,Stationary,ABD,15,50,-0.001667,-0.028931,0.025598
+Reference,AbruptReturn,ABD,15,50,0.001667,-0.024746,0.028079
+Reference,GradualSwitch,ABD,15,50,-0.006667,-0.034078,0.020745
+FastConsistent,Stationary,ABD,15,50,-0.010000,-0.036906,0.016906
+FastConsistent,AbruptReturn,ABD,15,50,-0.010000,-0.036906,0.016906
+FastConsistent,GradualSwitch,ABD,15,50,-0.018333,-0.045090,0.008423
+SlowNoisy,Stationary,ABD,15,50,-0.001667,-0.016402,0.013069
+SlowNoisy,AbruptReturn,ABD,15,50,-0.010000,-0.029512,0.009512
+SlowNoisy,GradualSwitch,ABD,15,50,-0.021667,-0.037393,-0.005940
+AttackAware,Stationary,ABD,15,50,0.003333,-0.023282,0.029948
+AttackAware,AbruptReturn,ABD,15,50,0.005000,-0.020940,0.030940
+AttackAware,GradualSwitch,ABD,15,50,-0.005000,-0.031808,0.021808

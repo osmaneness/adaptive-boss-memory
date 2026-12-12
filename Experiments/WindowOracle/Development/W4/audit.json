@@ -1,0 +1,11 @@
+{
+    "protocol": "window-oracle-development-v1-W4",
+    "sourceSha256": "121612e63d207e4dcaf18e37968d540afa06895d21c891a252dac3d41055520d",
+    "conditions": 1440,
+    "fights": 4320,
+    "decisions": 207360,
+    "violations": 0,
+    "seedsPerCell": 20,
+    "meanSelectionMs": 0.0007039723568595946,
+    "p95SelectionMs": 0.0010999999940395356
+}

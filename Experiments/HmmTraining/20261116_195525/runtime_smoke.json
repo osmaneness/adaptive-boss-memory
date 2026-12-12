@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "training_decisions": 46080,
+  "validation_decisions": 69120,
+  "development_decisions": 124416,
+  "count_estimates": "reproduced",
+  "filter_replay": "reproduced",
+  "baseline_B0_B1": "unchanged",
+  "changed_memory_effect_cells": 6,
+  "runtime_smoke": "frame 2 to 422, 3 completed decisions; fitted model SHA-specific memory path; returned to default BossArena"
+}

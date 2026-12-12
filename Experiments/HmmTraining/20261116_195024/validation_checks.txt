@@ -1,0 +1,2 @@
+PASS: finite posterior; invalid model rejected; fitted B2/B3 first-fight parity; legacy learning and experiment checks
+Player diversity checks passed for all 12 family/schedule combinations, change labels, attack response, mixed recall accounting and censored detection

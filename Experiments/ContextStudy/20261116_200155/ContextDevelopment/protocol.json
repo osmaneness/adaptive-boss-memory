@@ -1,0 +1,133 @@
+{
+    "protocol": "development-diversity-v2",
+    "families": [
+        "Reference",
+        "FastConsistent",
+        "SlowNoisy",
+        "AttackAware"
+    ],
+    "schedules": [
+        "Stationary",
+        "AbruptReturn",
+        "GradualSwitch"
+    ],
+    "playerPolicies": [
+        {
+            "name": "Reference",
+            "preferred": 0.8,
+            "opposite": 0.13,
+            "missedReaction": 0.06,
+            "latencyMin": 0.1599999964237213,
+            "latencyMax": 0.6200000047683716,
+            "targetedSideAvoidance": 0.0
+        },
+        {
+            "name": "FastConsistent",
+            "preferred": 0.9,
+            "opposite": 0.06,
+            "missedReaction": 0.02,
+            "latencyMin": 0.10000000149011612,
+            "latencyMax": 0.3499999940395355,
+            "targetedSideAvoidance": 0.0
+        },
+        {
+            "name": "SlowNoisy",
+            "preferred": 0.62,
+            "opposite": 0.23,
+            "missedReaction": 0.15,
+            "latencyMin": 0.41999998688697817,
+            "latencyMax": 0.8999999761581421,
+            "targetedSideAvoidance": 0.0
+        },
+        {
+            "name": "AttackAware",
+            "preferred": 0.72,
+            "opposite": 0.18,
+            "missedReaction": 0.05,
+            "latencyMin": 0.20000000298023225,
+            "latencyMax": 0.550000011920929,
+            "targetedSideAvoidance": 0.35
+        }
+    ],
+    "hmm": {
+        "id": "action-conditioned-supervised-v1",
+        "transition": [
+            0.98252307245113,
+            0.017476927548869996,
+            0.027326440177252586,
+            0.9726735598227474
+        ],
+        "emission": [
+            0.5875084330504563,
+            0.10797855342115542,
+            0.3045130135283884,
+            0.11303911175584444,
+            0.5991184511521509,
+            0.2878424370920047
+        ],
+        "initial": [
+            0.5,
+            0.5
+        ],
+        "actionEmission": [
+            0.5655969342586286,
+            0.16635148922365246,
+            0.268051576517719,
+            0.10143927656341873,
+            0.6164057532742323,
+            0.282154970162349,
+            0.6138264050360039,
+            0.08788215706701619,
+            0.29829143789697989,
+            0.16027164735318107,
+            0.592722221689822,
+            0.2470061309569969,
+            0.5631938838791105,
+            0.08908511469863113,
+            0.34772100142225839,
+            0.09230482744325716,
+            0.5812961874503617,
+            0.3263989851063811,
+            0.5933755506225866,
+            0.09626306634906269,
+            0.31036138302835067,
+            0.1099320555809652,
+            0.6043968744710877,
+            0.28567106994794708,
+            0.6030684808019721,
+            0.09075777931224083,
+            0.3061737398857871,
+            0.09195779261286155,
+            0.5999280437033887,
+            0.30811416368374969
+        ]
+    },
+    "seeds": [
+        101,
+        102,
+        103
+    ],
+    "windows": [
+        5,
+        10,
+        15
+    ],
+    "decisionsPerFight": 48,
+    "earlyDecisions": 12,
+    "dt": 0.01666666753590107,
+    "scenarios": [
+        "ABA",
+        "ABC"
+    ],
+    "trainingStatus": "Action-conditioned synthetic-label fit; train 201-220; shrinkage 30 pre-fixed; validation 301-310 reused for development",
+    "termination": "Fixed decision budget; health termination and player attacks disabled for controlled boss reward evaluation",
+    "randomization": "Counter-keyed seed/fight/decision/channel; matched exogenous draws across methods",
+    "unknownProtection": "Confidence/directional evidence only; no calibrated unknown-strategy likelihood detector",
+    "runtime": "6000.5.9f1",
+    "createdUtc": "2026-11-16T20:02:04.8582916Z",
+    "sourceSha256": "cd7c51ad9ae5917aa276ee85f6fc86f3fea2648a95ed1bc8d98885b10470d4fb",
+    "telegraph": 0.800000011920929,
+    "outcome": 0.20000000298023225,
+    "recovery": 0.8500000238418579,
+    "attackCooldown": 2.4000000953674318
+}

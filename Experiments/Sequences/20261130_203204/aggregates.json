@@ -1,0 +1,68 @@
+[
+  {
+    "profile": "Conditional",
+    "order": 1,
+    "seeds": 20,
+    "queries": 1600,
+    "issued": 0,
+    "correct": 0,
+    "coverage": 0.0,
+    "correct_per_query": 0.0,
+    "conditional_accuracy": null
+  },
+  {
+    "profile": "Conditional",
+    "order": 3,
+    "seeds": 20,
+    "queries": 1600,
+    "issued": 1360,
+    "correct": 1360,
+    "coverage": 0.85,
+    "correct_per_query": 0.85,
+    "conditional_accuracy": 1.0
+  },
+  {
+    "profile": "Switch",
+    "order": 1,
+    "seeds": 20,
+    "queries": 1600,
+    "issued": 0,
+    "correct": 0,
+    "coverage": 0.0,
+    "correct_per_query": 0.0,
+    "conditional_accuracy": null
+  },
+  {
+    "profile": "Switch",
+    "order": 3,
+    "seeds": 20,
+    "queries": 1600,
+    "issued": 865,
+    "correct": 785,
+    "coverage": 0.540625,
+    "correct_per_query": 0.490625,
+    "conditional_accuracy": 0.9075144508670521
+  },
+  {
+    "profile": "Random",
+    "order": 1,
+    "seeds": 20,
+    "queries": 1600,
+    "issued": 0,
+    "correct": 0,
+    "coverage": 0.0,
+    "correct_per_query": 0.0,
+    "conditional_accuracy": null
+  },
+  {
+    "profile": "Random",
+    "order": 3,
+    "seeds": 20,
+    "queries": 1600,
+    "issued": 6,
+    "correct": 2,
+    "coverage": 0.00375,
+    "correct_per_query": 0.00125,
+    "conditional_accuracy": 0.3333333333333333
+  }
+]
